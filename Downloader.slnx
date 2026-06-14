@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="WebPageDownloader.Host/WebPageDownloader.Host.csproj" />
+  <Project Path="WebPageDownloader.Tests/WebPageDownloader.Tests.csproj" />
+  <Project Path="WebPageDownloader/WebPageDownloader.csproj" />
+</Solution>
